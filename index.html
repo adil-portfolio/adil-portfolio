@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b14">
+  <meta name="description" content="ADIL — Mr. Adil's personal portfolio. Explore web projects, five mini-games, creative experiments, and two travel website demos.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ADIL — Mr. Adil | Student Developer">
+  <meta property="og:description" content="A creative portfolio featuring projects, mini-games, and travel website demos.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <title>ADIL — Mr. Adil | Personal Portfolio</title>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Mr. Adil","email":"mailto:mradil372526@gmail.com","jobTitle":"Student Developer","knowsAbout":["HTML","CSS","JavaScript","Web Development","Creative Coding"]}
+  </script>
+</head>
+<body>
+  <div class="bg-orb orb-a" aria-hidden="true"></div><div class="bg-orb orb-b" aria-hidden="true"></div>
+  <header class="topbar" id="top">
+    <a class="brand" href="#home" aria-label="ADIL home"><span class="brand-symbol">A<span>.</span></span><span>ADIL<span class="accent">.</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav class="nav" id="siteNav">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#playlab">Play Lab</a><a href="#travel">Travel Demos</a><a href="#assistant">AI Chat</a><a class="nav-cta" href="#contact">Contact ↗</a>
+    </nav>
+    <button class="install-btn" id="installBtn" hidden>＋ Install</button>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="home">
+      <div class="hero-text reveal">
+        <div class="eyebrow"><span class="pulse"></span> STUDENT DEVELOPER <i>·</i> BANGLADESH</div>
+        <p class="hello">Hello, I'm</p>
+        <h1>Mr. <span class="gradient">Adil</span><span class="accent">.</span></h1>
+        <div class="role">I like to <span id="roleText">build creative websites.</span><b class="caret">|</b></div>
+        <p class="hero-desc">I’m learning by building. This is my digital space to share front-end projects, interactive experiments, mini-games, and ideas I’m exploring.</p>
+        <div class="hero-actions"><a class="btn primary" href="#projects">Explore Projects ↗</a><a class="btn secondary" href="#about">About Me ↓</a></div>
+        <div class="hero-pills"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>AI Explorer</span></div>
+        <div class="hero-foot"><span>✳ Curious mind. Always learning.</span><span>⌖ Bangladesh</span></div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="art-grid"></div><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="profile-card">
+          <div class="profile-top"><span>MY PROFILE</span><span>● ● ●</span></div>
+          <div class="photo-frame"><img id="profileImage" src="/assets/profile-placeholder.svg" alt="Adil profile photo placeholder"></div>
+          <div class="profile-bottom"><div><strong>MR. ADIL</strong><small>Student Developer</small></div><span class="verified-mark">✦</span></div>
+        </div>
+        <div class="float-tag tag-left">&lt;/&gt; HTML · CSS · JS</div><div class="float-tag tag-right">✧ Creative Builder</div>
+        <div class="photo-tools"><label for="photoInput" class="photo-upload">＋ Preview my photo</label><input id="photoInput" type="file" accept="image/png,image/jpeg,image/webp" hidden><small>Local preview only — see photo guide below</small></div>
+      </div>
+      <a class="scroll-down" href="#about">SCROLL TO EXPLORE ↓</a>
+    </section>
+
+    <div class="ticker"><div class="ticker-track"><span>WEB DEVELOPMENT</span> ✦ <span>CREATIVE CODING</span> ✦ <span>JAVASCRIPT</span> ✦ <span>MINI GAMES</span> ✦ <span>TRAVEL UI</span> ✦ <span>WEB DEVELOPMENT</span> ✦ <span>CREATIVE CODING</span> ✦ <span>JAVASCRIPT</span> ✦</div></div>
+
+    <section class="section wrap" id="about">
+      <div class="section-head reveal"><p class="eyebrow">01 / ABOUT ME</p><h2>Curiosity today.<br><span class="muted">Better projects tomorrow.</span></h2></div>
+      <div class="about-grid">
+        <div class="quote-card reveal"><span class="quote-mark">“</span><p>Every project starts with one small idea. I learn by trying, testing, fixing, and improving.</p><small>— Adil</small></div>
+        <div class="about-copy reveal"><p class="lead">I’m Adil, a student who enjoys technology and making things for the web.</p><p>I’m currently practising front-end development with HTML, CSS, and JavaScript. I enjoy learning how websites work, making interactive pages, and exploring beginner-friendly AI ideas.</p><p>This portfolio is a record of my learning journey. Some items are practice demos, and I’ll keep improving them as I learn more.</p>
+          <div class="stat-row"><div><strong>05</strong><span>Mini-games</span></div><div><strong>02</strong><span>Travel demos</span></div><div><strong>01</strong><span>Learning journey</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="skills"><div class="wrap">
+      <div class="section-head reveal"><p class="eyebrow">02 / MY TOOLBOX</p><h2>What I'm <span class="gradient">learning.</span></h2><p class="section-sub">A growing skill set — focused on practice and understanding the fundamentals.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card reveal"><span class="skill-icon orange">5</span><small>01</small><h3>HTML</h3><p>Building page structure with clear and meaningful elements.</p><div class="tags"><span>Semantic HTML</span><span>Forms</span></div></article>
+        <article class="skill-card reveal"><span class="skill-icon blue">✦</span><small>02</small><h3>CSS</h3><p>Creating layouts, responsive pages, colour systems, and motion.</p><div class="tags"><span>Flexbox</span><span>Grid</span></div></article>
+        <article class="skill-card reveal"><span class="skill-icon yellow">JS</span><small>03</small><h3>JavaScript</h3><p>Adding logic, events, games, and useful interactions.</p><div class="tags"><span>DOM</span><span>Events</span></div></article>
+        <article class="skill-card reveal"><span class="skill-icon violet">✳</span><small>04</small><h3>AI Exploration</h3><p>Learning what AI can do and how to connect it responsibly.</p><div class="tags"><span>AI concepts</span><span>API basics</span></div></article>
+        <article class="skill-card reveal"><span class="skill-icon mint">◈</span><small>05</small><h3>Creative Coding</h3><p>Experimenting with interactive browser experiences.</p><div class="tags"><span>Canvas</span><span>p5.js concepts</span></div></article>
+        <article class="skill-card skill-highlight reveal"><span class="skill-icon white">↗</span><small>06</small><h3>Problem Solving</h3><p>Breaking a big idea into smaller steps and improving through testing.</p><div class="tags"><span>Practice</span><span>Consistency</span></div></article>
+      </div>
+    </div></section>
+
+    <section class="section wrap" id="projects">
+      <div class="section-head reveal"><p class="eyebrow">03 / PROJECT SHOWCASE</p><h2>Things I’ve <span class="muted">built & explored.</span></h2><p class="section-sub">Practice projects and interactive demos. Open the demos and try them in your browser.</p></div>
+      <div class="projects-grid">
+        <article class="project-card project-feature reveal"><div class="project-visual expense-visual"><div class="mini-dashboard"><div class="dash-top"><i></i><i></i><i></i><span>EXPENSE TRACKER</span></div><small>Total balance</small><strong>৳ 12,450</strong><div class="dash-bars"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div><div class="dash-foot"><span>↗ Demo interface</span><span>MONTHLY VIEW</span></div></div><em>PROJECT / 01</em></div><div class="project-info"><div><span class="project-type">WEB APP · PRACTICE</span><h3>Smart Expense Tracker</h3><p>A practice dashboard concept for adding income and expenses, and reviewing a simple balance.</p></div><span class="project-num">01</span></div><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+        <article class="project-card reveal"><div class="project-visual voice-visual"><div class="voice-ring">◖<i>♫</i>◗</div><div class="voice-line">“draw at an angle”</div><div class="canvas-line"></div><em>PROJECT / 02</em></div><div class="project-info"><div><span class="project-type">INTERACTIVE WEB</span><h3>Voice Controlled Canvas</h3><p>A browser experiment with voice input and canvas drawing concepts.</p></div><span class="project-num">02</span></div><div class="tags"><span>JavaScript</span><span>Canvas</span><span>Voice API</span></div></article>
+        <article class="project-card reveal"><div class="project-visual ai-visual"><div class="ai-window"><div class="ai-window-head">✳ ADIL ASSISTANT <span>● ONLINE DEMO</span></div><p class="chat-sample user-sample">How do websites work?</p><p class="chat-sample bot-sample">HTML, CSS and JavaScript work together.</p></div><em>EXPERIMENT / 03</em></div><div class="project-info"><div><span class="project-type">AI CONCEPT</span><h3>Adil Assistant</h3><p>A portfolio helper that answers basic questions in Demo Mode, with optional server-side AI.</p></div><span class="project-num">03</span></div><div class="tags"><span>JavaScript</span><span>Node.js</span><span>AI concepts</span></div></article>
+      </div>
+    </section>
+
+    <section class="section play-section" id="playlab"><div class="wrap">
+      <div class="section-head reveal"><p class="eyebrow">04 / INTERACTIVE PLAY LAB</p><h2>Five mini-games.<br><span class="gradient">Pick one and play.</span></h2><p class="section-sub">These are small browser games built with JavaScript. No account or download needed.</p></div>
+      <div class="games-grid">
+        <article class="game-card reveal"><div class="game-title"><span class="game-emoji">⭕</span><div><h3>Tic-Tac-Toe</h3><small>Two-player mini game</small></div></div><div class="ttt-board" id="tttBoard" aria-label="Tic Tac Toe board"></div><p class="game-status" id="tttStatus">X starts. Choose a square.</p><button class="small-btn" id="tttReset">Restart game ↻</button></article>
+        <article class="game-card reveal"><div class="game-title"><span class="game-emoji">✊</span><div><h3>Rock Paper Scissors</h3><small>Play against the computer</small></div></div><div class="rps-choices"><button data-rps="rock">✊<small>Rock</small></button><button data-rps="paper">✋<small>Paper</small></button><button data-rps="scissors">✌️<small>Scissors</small></button></div><div class="game-result" id="rpsResult">Make your move!</div><div class="score-line" id="rpsScore">You 0 — 0 Computer</div></article>
+        <article class="game-card reveal"><div class="game-title"><span class="game-emoji">🧠</span><div><h3>Memory Match</h3><small>Find all matching pairs</small></div></div><div class="memory-grid" id="memoryGrid"></div><div class="game-status" id="memoryStatus">Find the matching symbols.</div><button class="small-btn" id="memoryReset">Shuffle cards ↻</button></article>
+        <article class="game-card reveal"><div class="game-title"><span class="game-emoji">🔢</span><div><h3>Number Guess</h3><small>Guess the secret number</small></div></div><p class="game-instruction">I picked a number between 1 and 50.</p><form class="guess-form" id="guessForm"><input id="guessInput" type="number" min="1" max="50" placeholder="Your guess" required><button class="small-btn" type="submit">Check</button></form><div class="game-result" id="guessResult">You have 7 tries.</div><button class="text-btn" id="guessReset">New number ↻</button></article>
+        <article class="game-card reveal"><div class="game-title"><span class="game-emoji">⭐</span><div><h3>Star Tap</h3><small>Tap as many stars as you can</small></div></div><div class="tap-zone" id="tapZone"><span id="tapStar">✦</span><small>Press Start to play</small></div><div class="tap-meta"><span id="tapScore">Score: 0</span><span id="tapTime">Time: 15s</span></div><button class="small-btn" id="tapStart">Start 15-second round ▶</button></article>
+      </div>
+      <p class="game-note">Games are for practice and fun. Scores stay in this page session only.</p>
+    </div></section>
+
+    <section class="section wrap" id="travel">
+      <div class="section-head reveal"><p class="eyebrow">05 / TRAVEL WEBSITE UI DEMOS</p><h2>Two destinations.<br><span class="muted">Two website concepts.</span></h2><p class="section-sub">These are design demos inspired by Bangladesh destinations, not booking services or real tour operators.</p></div>
+      <div class="travel-grid">
+        <article class="travel-card cox-card reveal"><div class="travel-photo sea-photo"><span class="travel-label">TRAVEL WEBSITE DEMO 01</span><div class="sea-sun"></div><div class="sea-horizon"></div><div class="sea-wave"></div></div><div class="travel-info"><span class="project-type">COASTAL ESCAPE · BANGLADESH</span><h3>Cox’s Bazar Explorer</h3><p>A sample travel landing page with a destination overview, suggested activity ideas, and a simple day-plan concept.</p><button class="btn primary travel-open" data-tour="cox">Explore demo ↗</button></div></article>
+        <article class="travel-card sajek-card reveal"><div class="travel-photo hill-photo"><span class="travel-label">TRAVEL WEBSITE DEMO 02</span><div class="hill hill-back"></div><div class="hill hill-front"></div><div class="hill-fog"></div></div><div class="travel-info"><span class="project-type">HILL ESCAPE · BANGLADESH</span><h3>Sajek Valley Escape</h3><p>A second tourism website concept focused on hill scenery, a simple sample itinerary, and a calm visual style.</p><button class="btn primary travel-open" data-tour="sajek">Explore demo ↗</button></div></article>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="journey"><div class="wrap journey-layout"><div class="section-head reveal"><p class="eyebrow">06 / LEARNING JOURNEY</p><h2>One step at a time.<br><span class="gradient">Keep building.</span></h2><p class="section-sub">My goal is to understand the code behind each feature, not just make a page look good.</p></div><div class="timeline reveal"><div class="timeline-row"><b>01</b><div><h3>Learn the foundations</h3><p>Understand HTML, CSS, JavaScript, and how the browser works.</p></div></div><div class="timeline-row"><b>02</b><div><h3>Build small experiments</h3><p>Make forms, dashboards, games, and interactive elements.</p></div></div><div class="timeline-row"><b>03</b><div><h3>Test and improve</h3><p>Find bugs, read errors, and improve the user experience.</p></div></div><div class="timeline-row"><b>04</b><div><h3>Explore new ideas</h3><p>Learn about APIs, AI concepts, and better ways to build useful websites.</p></div></div></div></div></section>
+
+    <section class="section wrap" id="assistant"><div class="assistant-layout reveal"><div class="assistant-copy"><p class="eyebrow">07 / ASK THE PORTFOLIO</p><h2>Meet <span class="gradient">Adil Assistant.</span></h2><p>Ask about Adil’s portfolio, the games, projects, travel demos, or beginner web development. It works in Demo Mode without an API key. Live AI is optional and must be configured privately on the server.</p><div class="ai-status" id="aiStatus"><i></i> DEMO MODE READY</div><div class="quick-prompts"><button data-prompt="Tell me about Adil">About Adil</button><button data-prompt="What games are here?">Games</button><button data-prompt="What projects can I try?">Projects</button></div></div><div class="chat-card"><div class="chat-head"><div class="chat-icon">A.</div><div><strong>Adil Assistant</strong><small>Portfolio helper</small></div><span class="chat-live">● READY</span></div><div class="chat-messages" id="chatMessages" aria-live="polite"><div class="bubble bot">Hi! I’m Adil Assistant. Ask me about the portfolio, games, projects, or web development.</div></div><form class="chat-form" id="chatForm"><input id="chatInput" maxlength="1200" placeholder="Type your message..." autocomplete="off" required><button type="submit" aria-label="Send message">➤</button></form><p class="chat-privacy">Please do not enter passwords or private information.</p></div></div></section>
+
+    <section class="section contact-section" id="contact"><div class="wrap contact-layout"><div class="contact-copy reveal"><p class="eyebrow">08 / SAY HELLO</p><h2>Let’s make<br><span class="gradient">something useful.</span></h2><p>Have feedback or a project idea? Send a message by email.</p><a class="email-link" href="mailto:mradil372526@gmail.com">mradil372526@gmail.com ↗</a><button class="text-btn" id="copyEmail">Copy email address ▣</button></div><div class="contact-stamp reveal"><span>ADIL</span><small>LEARN · BUILD · GROW</small><b>✳</b></div></div></section>
+  </main>
+
+  <footer class="footer wrap"><a class="footer-brand" href="#home">ADIL<span>.</span></a><p>Made as a learning portfolio by Mr. Adil.</p><div><span>© <span id="year"></span> ADIL</span><a href="#top">Back to top ↑</a></div></footer>
+
+  <dialog class="tour-dialog" id="tourDialog"><button class="dialog-close" id="closeTour" aria-label="Close">×</button><div class="dialog-kicker" id="tourKicker">TRAVEL WEBSITE DEMO</div><h2 id="tourTitle">Destination</h2><p id="tourDescription"></p><div class="tour-columns"><div><h3>Sample highlights</h3><ul id="tourHighlights"></ul></div><div><h3>Sample day plan</h3><ol id="tourPlan"></ol></div></div><p class="dialog-note">Student design concept only. No bookings, payment, transport, or accommodation are offered.</p></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
